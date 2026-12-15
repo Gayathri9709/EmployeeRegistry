@@ -56,7 +56,6 @@ class EmployeeRegistry
     }
 }
 
-// Main class where the program starts
 class Program
 {
     static void Main(string[] args)
